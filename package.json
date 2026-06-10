@@ -8,6 +8,10 @@
     "type": "git",
     "url": "git+https://github.com/handlewithcarecollective/remark-prosemirror.git"
   },
+  "homepage": "https://github.com/handlewithcarecollective/remark-prosemirror#readme",
+  "bugs": {
+    "url": "https://github.com/handlewithcarecollective/remark-prosemirror/issues"
+  },
   "author": "Shane Friedman <shane@handlewithcare.dev>",
   "license": "MIT",
   "packageManager": "yarn@4.5.3",
